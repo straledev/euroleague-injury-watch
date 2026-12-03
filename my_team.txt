@@ -1,0 +1,11 @@
+# Your players, one per line, as in the game: they get a star in the messages
+A. Balcerowski
+N. Sako
+S. Vezenkov
+N. Hifi
+T. Carter
+A. Feliz
+D. Davidovac
+G. Procida
+O. Dobric
+D. Brizuela
