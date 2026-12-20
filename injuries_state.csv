@@ -1,41 +1,38 @@
 team,player,status,comment,key
 EFS,Isaia Cordinier,Out,Out indefinitely (rehab after surgery),EFS|isaia cordinier
-EFS,Ruzgar Fenemen,Out,DNP in Rounds 1-17 (coach's decision),EFS|ruzgar fenemen
+EFS,Ruzgar Fenemen,Doubtful,DNP in Rounds 1-18 (coach's decision),EFS|ruzgar fenemen
 EFS,Mike James,Out,"Suffered an Achilles tendon injury in Round 3, underwent surgery",EFS|mike james
-EFS,D. Karutasu,Ready,Played 1 minute in Round 17 after DNP in Rounds 1-16 (coach's decision),EFS|d karutasu
+EFS,D. Karutasu,Uncertain,DNP in Round 18. Played 1 minute in Round 17 after DNP in Rounds 1-16 (coach's decision),EFS|d karutasu
 EFS,Collin Malcolm,Out,Tore right hamstring in Round 16. Set to miss 4-6 weeks (12.11),EFS|collin malcolm
-EFS,David Mutaf,Out,Ruled out for Round 18 after DNP in Rounds 1-17 (coach's decision),EFS|david mutaf
-EFS,Ercan Osmani,Out,Ruled out for Round 18 after DNP in Rounds 15-17 (undisclosed),EFS|ercan osmani
-MIL,Nicola Akele,Out,Not included in 12-man roster after DNP in Rounds 12-17 (coach's decision),MIL|nicola akele
-MIL,Devin Booker,Out,Out for up to three months (11.06).,MIL|devin booker
-MIL,Diego Flaccadori,Out,Not included in 12-man roster after DNP in Rounds 2-17 (coach's decision). Played in the domestic league (12.13),MIL|diego flaccadori
+EFS,David Mutaf,Doubtful,DNP in Rounds 1-18 (coach's decision),EFS|david mutaf
+EFS,Ercan Osmani,Uncertain,DNP in Rounds 15-18 (undisclosed),EFS|ercan osmani
+MIL,Nicola Akele,Uncertain,DNP in Rounds 12-18 (coach's decision),MIL|nicola akele
+MIL,Devin Booker,Out,Out for up to three months (11.06),MIL|devin booker
+MIL,Diego Flaccadori,Uncertain,DNP in Rounds 2-18 (coach's decision),MIL|diego flaccadori
 MIL,Marko Guduric,Out,Suffered left ankle sprain in Round 16 . Will be re-evaluated in three weeks,MIL|marko guduric
-MIL,Ze'rik Onyema,Ready,Included in 12-man roster for Round 18 after DNP in Rounds 15-17 despite being included in roster (coach's decision),MIL|zerik onyema
-MIL,Alec Peters,Ready,Included in 12-man roster after playing 6 minutes in Round 17 following DNP in Rounds 14-16 (hip/psoas muscle injury).,MIL|alec peters
-MIL,Dain Dainja,Ready,Included in 12-man roster as new signing (12.15),MIL|dain dainja
-MIL,Abdu Kone,Out,Not included in 12-man roster (coach's decision),MIL|abdu kone
+MIL,Ze'rik Onyema,Uncertain,DNP in Rounds 15-18 despite being included in roster (coach's decision),MIL|zerik onyema
+MIL,Abdu Kone,Uncertain,DNP in Round 18 (coach's decision),MIL|abdu kone
 MIL,Yoan Makoundou,Out,"Out indefinitely, since he stepped away from team practices to improve fitness ( left knee injury )",MIL|yoan makoundou
 MIL,Justin Minaya,Out,"Suffered a right leg soleus injury (12.13), out for three weeks",MIL|justin minaya
 MIL,Josh Nebo,Out,"Suffered a partial avulsion of the patellar tendon in his right knee (out 3 to 4 months, 11.22)",MIL|josh nebo
-MIL,Juan Nunez,Out,Not included in 12-man roster after DNP in Round 17 (coach's decision),MIL|juan nunez
-MIL,Kevin Punter,Ready,Included in 12-man roster after suffering an ankle sprain in a domestic league game (11.08),MIL|kevin punter
-MIL,Agustin Ubal,Out,Not included in 12-man roster (coach's decision),MIL|agustin ubal
-BJK,Yagiz Aksu,Ready,DNP in Rounds 1-17 (coach's decision),BJK|yagiz aksu
-BJK,Metecan Birsen,Out,"Suffered an injury in Round 15, not in 12-man roster in Rounds 16-17. DNP in the domestic league (12.13)",BJK|metecan birsen
-BJK,Wenyen Gabriel,Out,Out indefinitely with undisclosed longterm injury (11.22),BJK|wenyen gabriel
-BJK,Berk Ugurlu,Out,DNP in Rounds 11-17 (coach's decision). DNP in the domestic league (12.13),BJK|berk ugurlu
-BJK,Lonnie Walker IV,Out,DNP in Round 17 (undisclosed injury),BJK|lonnie walker iv
-BJK,Ante Zizic,Out,DNP in Round 17 (right ankle injury),BJK|ante zizic
-CZV,Patrick Baldwin Jr.,Ready,"Included in 12-man roster in Round 18 after DNP in Round 16-17 (coach's decision), was registered in Round 17, but DNP",CZV|patrick baldwin jr
+MIL,Juan Nunez,Uncertain,DNP in Rounds 17-18 (coach's decision),MIL|juan nunez
+MIL,Agustin Ubal,Uncertain,DNP in Round 18 (coach's decision),MIL|agustin ubal
+BJK,Yagiz Aksu,Uncertain,DNP in Rounds 1-18 (coach's decision),BJK|yagiz aksu
+BJK,Metecan Birsen,Uncertain,"Suffered an injury in Round 15, not in 12-man roster in Rounds 16-18",BJK|metecan birsen
+BJK,Devon Dotson,Uncertain,Suffered injury in Round 17 and did not play in Round 18,BJK|devon dotson
+BJK,Wenyen Gabriel,Out,Underwent surgery on November 25 to repair torn ACL,BJK|wenyen gabriel
+BJK,Berk Ugurlu,Uncertain,DNP in Rounds 11-18 (coach's decision),BJK|berk ugurlu
+BJK,Lonnie Walker IV,Uncertain,DNP in Rounds 17-18 (undisclosed injury),BJK|lonnie walker iv
+BJK,Ante Zizic,Uncertain,DNP in Rounds 17-18 (right ankle injury),BJK|ante zizic
+CZV,Patrick Baldwin Jr.,Uncertain,DNP in Rounds 16-18 (coach's decision),CZV|patrick baldwin jr
 CZV,Jovan Bikic,Out,"Out indefinitely, as he's not included in official Euroleague roster",CZV|jovan bikic
-CZV,Andrej Bjelic,Ready,Included in 12-man roster after DNP in Rounds 1-17 (coach's decision),CZV|andrej bjelic
-CZV,Jared Butler,Out,Not included in 12-man roster after being out due to a hamstring strain and amid departure reports,CZV|jared butler
+CZV,Jared Butler,Doubtful,Not included in 12-man roster after being out due to a hamstring strain and amid departure reports,CZV|jared butler
 CZV,Nikola Djurisic,Out,Out for around a month after suffering a quadriceps muscle injury in a national team game on December 2.,CZV|nikola djurisic
 CZV,Vojin Medarevic,Out,"Out indefinitely, as he's not included in official Euroleague roster",CZV|vojin medarevic
 CZV,Stefan Miljenovic,Out,Out indefinitely after undergoing ankle surgery on Nov. 10,CZV|stefan miljenovic
 CZV,Aleksej Nedeljkovic,Out,"Out indefinitely, as he's not included in official Euroleague roster",CZV|aleksej nedeljkovic
-CZV,Jordan Nwora,Out,"Not included in 12-man roster (undisclosed), according to Serbian media",CZV|jordan nwora
-CZV,Semi Ojeleye,Out,Not included in 12-man roster after DNP in Round 17 (undisclosed issue),CZV|semi ojeleye
+CZV,Jordan Nwora,Uncertain,DNP in Round 18 (undisclosed),CZV|jordan nwora
+CZV,Semi Ojeleye,Uncertain,DNP in Rounds 17-18 (undisclosed issue),CZV|semi ojeleye
 CZV,Ognjen Simjanovski,Out,"Out indefinitely, as he's not included in official Euroleague roster",CZV|ognjen simjanovski
 DUB,Dwayne Bacon,Uncertain,Injured in Round 18,DUB|dwayne bacon
 DUB,Mouhammadou Jaiteh,Out,"Out indefinitely, as he continues rehab after Achilles injury.",DUB|mouhammadou jaiteh
@@ -43,8 +40,8 @@ DUB,Davion Mintz,Uncertain,DNP in Rounds 17-18 (minor rib injury),DUB|davion min
 DUB,Klemen Prepelic,Uncertain,DNP in Rounds 17-18 (coach's decision). Played in the domestic league (12.13),DUB|klemen prepelic
 DUB,McKinley Wright IV,Uncertain,DNP in Rounds 17-18 (minor knee injury),DUB|mckinley wright iv
 BAY,MarJon Beauchamp,Out,Out indefinitely after thumb surgery (12.03),BAY|marjon beauchamp
-BAY,Kilian Fischer,Out,DNP in Rounds 2-17 (coach's decision). DNP in the domestic cup (12.12),BAY|kilian fischer
-BAY,Vladimir Lucic,Ready,DNP in Round 17 (shoulder bruise),BAY|vladimir lucic
+BAY,Kilian Fischer,Uncertain,DNP in Rounds 2-18 (coach's decision),BAY|kilian fischer
+BAY,Niels Giffey,Uncertain,DNP in Round 18 (coach's decision),BAY|niels giffey
 FBT,Wade Baldwin IV,Uncertain,DNP in Round 18 (undisclosed),FBT|wade baldwin iv
 FBT,Braxton Key,Uncertain,Expected to be out for 6-8 weeks after undergoing surgery because of a dislocated finger and a tear. Estimated return is Round 19-21,FBT|braxton key
 FBT,Melih Mahmutoglu,Uncertain,DNP in Rounds 14-18 (coach's decision). Played in the domestic league (12.12),FBT|melih mahmutoglu
@@ -56,13 +53,11 @@ HTA,Tyler Ennis,Out,Joined team practices on November 19 after suffering a long-
 HTA,Vasilije Micic,Uncertain,"DNP in Rounds 16-18 due to conflict with Itoudis, per Israeli media .",HTA|vasilije micic
 HTA,Guy Palatin,Out,"Out indefinitely, as he's not included in official Euroleague roster",HTA|guy palatin
 HTA,Bar Timor,Uncertain,DNP in Rounds 7-18 (coach's decision). Played in the domestic league (12.12),HTA|bar timor
-KBA,Damion Baugh,Out,Not included in 12-man roster in Round 17 (illness) after a DNP in Round 16 (coach's decision). DNP in the domestic league (12.13),KBA|damion baugh
-KBA,Thierry Henry Alves De Souza,Out,Not included in 12-man roster (coach's decision),KBA|thierry henry alves de souza
-KBA,Kenneth Faried,Ready,DNP in Rounds 15-17 as he continues to recover from a left thigh injury. DNP in the domestic league (12.13),KBA|kenneth faried
-KBA,Clement Frisch,Out,Not included in 12-man roster in Round 17 (coach's decision),KBA|clement frisch
-KBA,Stefan Joksimovic,Ready,Played in Round 17 despite illness,KBA|stefan joksimovic
+KBA,Damion Baugh,Uncertain,DNP in Rounds 17-18 (illness),KBA|damion baugh
+KBA,Thierry Henry Alves De Souza,Uncertain,DNP in Round 18 (coach's decision),KBA|thierry henry alves de souza
+KBA,Clement Frisch,Uncertain,DNP in Rounds 17-18 (coach's decision),KBA|clement frisch
 KBA,Zacharie Perrin,Out,"Suffered a left hamstring injury in Round 17, will miss several weeks as of Dec. 18",KBA|zacharie perrin
-KBA,Pedro Souza,Out,Not included in 12-man roster in Round 17 (coach's decision),KBA|pedro souza
+KBA,Pedro Souza,Uncertain,DNP in Rounds 17-18 (coach's decision),KBA|pedro souza
 KBA,Juhann Begarin,Uncertain,DNP in Rounds 17-18 (calf injury),KBA|juhann begarin
 KBA,Jae Crowder,Uncertain,DNP in Rounds 15-18 (knee),KBA|jae crowder
 KBA,Mathis Dossou-Yovo,Out,Injured in Round 17 (calf injury). Out for a month (as of Dec. 17),KBA|mathis dossou yovo
@@ -75,38 +70,30 @@ MTA,Shane Hunter,Out,"Out indefinitely, as he's not included in official Eurolea
 MTA,Gur Lavi,Uncertain,DNP in Rounds 17-18 (coach's decision),MTA|gur lavi
 MTA,Gabriel Lundberg,Out,Will undergo surgery and not expected to return before February (quadriceps tendon partial tear),MTA|gabriel lundberg
 MTA,Daniel Theis,Doubtful,Expected to leave Maccabi,MTA|daniel theis
-OLY,Georgios Bourneles,Out,Not included in 12-man roster after DNP in Rounds 1-17 (coach's decision),OLY|georgios bourneles
-OLY,Tyler Dorsey,Out,Ruled out for Round 18 after DNP in Rounds 13-17 (coach's decision),OLY|tyler dorsey
-OLY,Antonios Karagiannidis,Out,Not included in 12-man roster after DNP in Rounds 1-17 (coach's decision),OLY|antonios karagiannidis
-OLY,Shaquielle McKissic,Ready,Included in 12-man roster as a new signing (12.15),OLY|shaquielle mckissic
+OLY,Georgios Bourneles,Uncertain,DNP in Rounds 1-18 (coach's decision),OLY|georgios bourneles
+OLY,Tyler Dorsey,Out,DNP in Rounds 13-18 (coach's decision). Suspended again,OLY|tyler dorsey
+OLY,Antonios Karagiannidis,Uncertain,DNP in Rounds 1-18 (coach's decision),OLY|antonios karagiannidis
 OLY,Jean Montero,Out,"Underwent a left knee meniscus injury, expected to be sidelined until the end of April.",OLY|jean montero
-OLY,Kostas Papanikolaou,Out,Set to miss Round 18 due to illness (tested positive for COVID-19),OLY|kostas papanikolaou
-OLY,George Papas,Out,DNP in Rounds 1-17 (coach's decision),OLY|george papas
-OLY,Aleksandr Vezenkov,Ready,Included in 12-man roster after DNP in Rounds 16-17 (biceps muscle spasms),OLY|aleksandr vezenkov
-PAO,Sylvain Francisco,Ready,"Did not travel to Munich with the team on Thursday due to a personal matter, but flew to Germany on game day (Friday)",PAO|sylvain francisco
-PAO,Nigel Hayes-Davis,Out,Lower back muscle spasm,PAO|nigel hayes davis
+OLY,Kostas Papanikolaou,Uncertain,"DNP in Round 18 (illness, tested positive for COVID-19)",OLY|kostas papanikolaou
+OLY,George Papas,Uncertain,DNP in Rounds 1-19 (coach's decision),OLY|george papas
+PAO,Nigel Hayes-Davis,Uncertain,DNP in Round 18 (lower back muscle spasm),PAO|nigel hayes davis
 PAO,Guerschon Yabusele,Uncertain,"Suffering from left knee bone edema after early exit vs. Bayern, no clear timetable for return",PAO|guerschon yabusele
-PAO,Panagiotis Kalaitzakis,Out,DNP in Rounds 13-17 (coach's decision). Played in the domestic league (12.13). Currently has a groin issue,PAO|panagiotis kalaitzakis
+PAO,Panagiotis Kalaitzakis,Uncertain,DNP in Rounds 13-18 (coach's decision). Currently has a groin issue,PAO|panagiotis kalaitzakis
 PAO,Ioannis Kouzeloglou,Out,"Out indefinitely, as he's not included in official Euroleague roster",PAO|ioannis kouzeloglou
-PAO,Eleftherios Mantzoukas,Out,DNP in Rounds 9-17,PAO|eleftherios mantzoukas
-PAO,Konstantinos Mitoglou,Out,Ruled out for Round 18 after DNP in Rounds 16-17 (hamstring). Expected to be out for 2-3 weeks as of Nov. 26,PAO|konstantinos mitoglou
-PAO,Dimitris Moraitis,Ready,Included in 12-man roster after DNP in Rounds 8-17 (coach's decision). Played in the domestic league (12.13),PAO|dimitris moraitis
-PAO,Iason Varvaritis,Out,Not included in 12-man roster after DNP in Rounds 1-17 (coach's decision) and traveling with the team,PAO|iason varvaritis
-PAR,Rodrigue Beaubois,Ready,Included in 12-man roster after DNP in Round 16-17 (new signing).Played in the domestic league (12.13),PAR|rodrigue beaubois
+PAO,Eleftherios Mantzoukas,Uncertain,DNP in Rounds 9-18,PAO|eleftherios mantzoukas
+PAO,Konstantinos Mitoglou,Uncertain,DNP in Rounds 16-18 (hamstring). Expected to be out for 2-3 weeks as of Nov. 26,PAO|konstantinos mitoglou
+PAO,Iason Varvaritis,Uncertain,DNP in Rounds 1-18 (coach's decision),PAO|iason varvaritis
 PAR,Nobel Boungou-Colo,Out,"Out indefinitely, as he's not included in official Euroleague roster",PAR|nobel boungou colo
-PAR,Tyson Etienne,Out,Suffered a fracture to the fifth finger of his right hand. DNP in the domestic league (12.13),PAR|tyson etienne
-PAR,Maozinha Pereira,Out,Not included in 12-man roster after DNP in Rounds 15-17 (undisclosed). DNP in the domestic league (12.13),PAR|maozinha pereira
-PAR,Jared Rhoden,Out,Not included in 12-man roster after DNP in Round 17 (undisclosed),PAR|jared rhoden
-PAR,T.J. Warren,Out,Not included in 12-man roster (coach's decision),PAR|tj warren
+PAR,Tyson Etienne,Out,Out since Round 14 (fractured right little finger). Expected to return in late January,PAR|tyson etienne
+PAR,Maozinha Pereira,Uncertain,DNP in Rounds 15-18 (undisclosed),PAR|maozinha pereira
+PAR,Jared Rhoden,Uncertain,DNP in Rounds 17-18 (undisclosed),PAR|jared rhoden
 PBB,Mitar Bosnjakovic,Out,"Out indefinitely, as he's not included in official Euroleague roster",PBB|mitar bosnjakovic
-PBB,Uros Danilovic,Out,Not included in 12-man roster after DNP in Rounds 2-17 (coach's decision),PBB|uros danilovic
-PBB,Robert Franks,Ready,Included in 12-man roster after DNP in Round 17 (coach's decision),PBB|robert franks
-PBB,Arijan Lakic,Ready,Included in 12-man roster after DNP in Round 17 (coach's decision),PBB|arijan lakic
+PBB,Uros Danilovic,Uncertain,DNP in Rounds 2-18 (coach's decision),PBB|uros danilovic
 PBB,Joffrey Lauvergne,Out,"Out indefinitely, as he has been deregistered from EuroLeague roster",PBB|joffrey lauvergne
-PBB,Mario Nakic,Out,Not included in 12-man roster after DNP in Round 17 (coach's decision),PBB|mario nakic
-PBB,Antonio Reeves,Out,Not included in 12-man roster (coach's decision),PBB|antonio reeves
-PBB,Nikola Tanaskovic,Out,Not included in 12-man roster (coach's decision),PBB|nikola tanaskovic
-PBB,Luca Vildoza,Out,"Suffered a finger fracture in Round 15. Set to undergo surgery, out indefinitely",PBB|luca vildoza
+PBB,Mario Nakic,Uncertain,DNP in Rounds 17-18 (coach's decision),PBB|mario nakic
+PBB,Antonio Reeves,Uncertain,DNP in Rounds 15-18 (coach's decision),PBB|antonio reeves
+PBB,Nikola Tanaskovic,Uncertain,DNP in Round 18 (coach's decision),PBB|nikola tanaskovic
+PBB,Luca Vildoza,Out,"Suffered a finger fracture in Round 15. Underwent surgery, out indefinitely",PBB|luca vildoza
 RMB,Gabriel Deck,Out,"Underwent left shoulder surgery on October 14, expected to be out until mid-February/mid-March.",RMB|gabriel deck
 RMB,Usman Garuba,Out,Out indefinitely with a torn ACL,RMB|usman garuba
 RMB,Timothe Luwawu-Cabarrot,Uncertain,DNP in Round 18 (sprained right ankle),RMB|timothe luwawu cabarrot
@@ -114,10 +101,10 @@ RMB,Olivier Sarr,Uncertain,DNP in Rounds 17-18 (foot),RMB|olivier sarr
 VBC,Mouhamadou Gueye,Uncertain,DNP in Rounds 16-18 (coach's decision). DNP in the domestic league (12.13),VBC|mouhamadou gueye
 VBC,Lucas Mari,Uncertain,DNP in Rounds 11-18 (coach's decision). DNP in the domestic league (12.13),VBC|lucas mari
 VBC,Nate Reuvers,Out,Set to miss several months after undergoing foot surgery (12.03),VBC|nate reuvers
-VIR,Matteo Baiocchi,Out,Not included in 12-man roster after DNP in Rounds 1-17 (coach's decision). Played in the domestic league (12.13),VIR|matteo baiocchi
+VIR,Matteo Baiocchi,Uncertain,DNP in Rounds 1-18 (coach's decision),VIR|matteo baiocchi
 VIR,Davide Casarin,Out,"Out for eight weeks and at least until Round 21 (bone bruise, 11.09)",VIR|davide casarin
-VIR,Francesco Ferrari,Out,Not included in 12-man roster after DNP in Round 13-17 (coach's decision). Played in the domestic league (12.13),VIR|francesco ferrari
-VIR,Daniel Hackett,Out,Not included in 12-man roster (coach's decision),VIR|daniel hackett
+VIR,Francesco Ferrari,Uncertain,DNP in Rounds 13-18 (coach's decision),VIR|francesco ferrari
+VIR,Daniel Hackett,Uncertain,DNP in Round 18 (coach's decision),VIR|daniel hackett
 ZAL,Kaodirichi Akobundu-Ehiogu,Uncertain,DNP in Rounds 15-18 (coach's decision),ZAL|kaodirichi akobundu ehiogu
 ZAL,Arnas Butkevičius,Out,Out indefinitely with foot injury,ZAL|arnas butkevicius
 ZAL,Dovydas Giedraitis,Out,Underwent knee surgery after an injury playing for national team (12.04). Will miss about five months,ZAL|dovydas giedraitis
