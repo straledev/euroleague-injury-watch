@@ -16,7 +16,7 @@ MIL,Yoan Makoundou,Out,"Out indefinitely, since he stepped away from team practi
 MIL,Justin Minaya,Out,"Suffered a right leg soleus injury (12.13), out for three weeks",MIL|justin minaya
 MIL,Josh Nebo,Out,"Suffered a partial avulsion of the patellar tendon in his right knee (out 3 to 4 months, 11.22)",MIL|josh nebo
 MIL,Juan Nunez,Uncertain,DNP in Rounds 17-18 (coach's decision). Played in the domestic league (12.20),MIL|juan nunez
-BJK,Yagiz Aksu,Uncertain,DNP in Rounds 1-18 (coach's decision). DNP in the domestic league (12.20),BJK|yagiz aksu
+BJK,Yagiz Aksu,Out,DNP in Rounds 1-18 (coach's decision). DNP in the domestic league (12.20),BJK|yagiz aksu
 BJK,Metecan Birsen,Out,"Suffered an injury in Round 15, not in 12-man roster in Rounds 16-18. DNP in the domestic league (12.20)",BJK|metecan birsen
 BJK,Wenyen Gabriel,Out,Underwent surgery on November 25 to repair torn ACL,BJK|wenyen gabriel
 BJK,Reggie Perry,Uncertain,New signing (12.20),BJK|reggie perry
@@ -31,7 +31,6 @@ CZV,Aleksej Nedeljkovic,Out,"Out indefinitely, as he's not included in official 
 CZV,Jordan Nwora,Uncertain,DNP in Round 18 (undisclosed). DNP in the domestic league (12.20),CZV|jordan nwora
 CZV,Semi Ojeleye,Uncertain,DNP in Rounds 17-18 (undisclosed issue). DNP in the domestic league (12.20),CZV|semi ojeleye
 CZV,Ognjen Simjanovski,Out,"Out indefinitely, as he's not included in official Euroleague roster",CZV|ognjen simjanovski
-DUB,Dwayne Bacon,Uncertain,Injured in Round 18. DNP in the domestic league (12.20),DUB|dwayne bacon
 DUB,Mouhammadou Jaiteh,Out,"Out indefinitely, as he continues rehab after Achilles injury.",DUB|mouhammadou jaiteh
 DUB,Davion Mintz,Uncertain,DNP in Rounds 17-18 (minor rib injury). DNP in the domestic league (12.20),DUB|davion mintz
 DUB,Klemen Prepelic,Uncertain,DNP in Rounds 17-18 (coach's decision). DNP in the domestic league (12.20),DUB|klemen prepelic
@@ -42,9 +41,9 @@ BAY,Niels Giffey,Uncertain,DNP in Round 18 (coach's decision). Played in the dom
 BAY,Justus Hollatz,Uncertain,DNP in domestic action on Sunday (illness),BAY|justus hollatz
 BAY,Duane Washington Jr.,Uncertain,DNP in domestic action on Sunday (undisclosed),BAY|duane washington jr
 FBT,Wade Baldwin IV,Ready,Played in the domestic league on Sunday after DNP in Round 18 (paternity),FBT|wade baldwin iv
-FBT,Braxton Key,Uncertain,Expected to be out for 6-8 weeks after undergoing surgery because of a dislocated finger and a tear. Estimated return is Round 19-21,FBT|braxton key
+FBT,Braxton Key,Out,Expected to be out for 6-8 weeks after undergoing surgery because of a dislocated finger and a tear. Estimated return is Round 19-21,FBT|braxton key
 FBT,Melih Mahmutoglu,Uncertain,DNP in Rounds 14-18 (coach's decision). Played in the domestic league (12.20),FBT|melih mahmutoglu
-FBT,Nicolo Melli,Uncertain,Expected to be out for 6-8 weeks after undergoing surgery because of a meniscus. Estimated return is Round 19-21,FBT|nicolo melli
+FBT,Nicolo Melli,Out,Expected to be out for 6-8 weeks after undergoing surgery because of a meniscus. Estimated return is Round 19-21,FBT|nicolo melli
 HTA,Oz Blayzer,Out,"Out indefinitely, as he's not included in official Euroleague roster",HTA|oz blayzer
 HTA,Tamir Blatt,Out,Suffered a hamstring injury in the domestic league and is expected to be out at least until Round 21 after DNP in Rounds 10-15 (coach's decision),HTA|tamir blatt
 HTA,Bruno Caboclo,Uncertain,DNP in Rounds 11-18 (calf tear). DNP in the domestic league (12.19),HTA|bruno caboclo
@@ -60,11 +59,12 @@ KBA,Juhann Begarin,Uncertain,DNP in Rounds 17-18 (hamstring muscle injury). DNP 
 KBA,Mathis Dossou-Yovo,Out,Injured in Round 17 (calf injury). Out for a month (as of Dec. 17),KBA|mathis dossou yovo
 KBA,Yves Pons,Out,Expected to miss at least two months with severe left ankle sprain as of 12.20,KBA|yves pons
 KBA,Lorenz Sanz,Uncertain,DNP in Rounds 10-18 (coach's decision). DNP in the domestic league (12.20),KBA|lorenz sanz
-MTA,Kamar Baldwin,Uncertain,DNP in Round 18 (foot pain). DNP in the domestic league (12.20),MTA|kamar baldwin
+MTA,Kamar Baldwin,Doubtful,DNP in Round 18 (foot pain). DNP in the domestic league (12.20),MTA|kamar baldwin
 MTA,Amit Ebo,Doubtful,DNP in Rounds 10-18 (coach's decision). DNP in the domestic league (12.20),MTA|amit ebo
 MTA,Shane Hunter,Out,"Out indefinitely, as he's not included in official Euroleague roster",MTA|shane hunter
 MTA,Gur Lavi,Uncertain,DNP in Rounds 17-18 (coach's decision).Played in the domestic league (12.20),MTA|gur lavi
 MTA,Gabriel Lundberg,Out,Will undergo surgery and not expected to return before February (quadriceps tendon partial tear),MTA|gabriel lundberg
+MTA,Yam Madar,Doubtful,Suffered ankle injury in the domestic league (12.21). Returned to the game but subsequently experienced severe swelling and difficulty putting weight on his foot,MTA|yam madar
 MTA,Daniel Theis,Doubtful,Expected to leave Maccabi,MTA|daniel theis
 OLY,Georgios Bourneles,Out,DNP in Rounds 1-18 (coach's decision). DNP in the domestic league (12.20),OLY|georgios bourneles
 OLY,Tyler Dorsey,Out,DNP in Rounds 13-18 (coach's decision). Suspended again,OLY|tyler dorsey
@@ -80,6 +80,7 @@ PAO,Eleftherios Mantzoukas,Out,DNP in Rounds 9-18. DNP in the domestic league (1
 PAO,Iason Varvaritis,Out,DNP in Rounds 1-18 (coach's decision). DNP in the domestic league (12.20),PAO|iason varvaritis
 PAR,Nobel Boungou-Colo,Out,"Out indefinitely, as he's not included in official Euroleague roster",PAR|nobel boungou colo
 PAR,Tyson Etienne,Out,Out since Round 14 (fractured right little finger). Expected to return in late January,PAR|tyson etienne
+PAR,Frank Ntilikina,Uncertain,Minor hamstring injury. Played only 1:28 in the domestic league over the weekend,PAR|frank ntilikina
 PAR,Maozinha Pereira,Uncertain,DNP in Rounds 15-18 (undisclosed). DNP in the domestic league (12.20),PAR|maozinha pereira
 PAR,Jared Rhoden,Uncertain,DNP in Rounds 17-18 (undisclosed). DNP in the domestic league (12.20),PAR|jared rhoden
 PAR,T.J. Warren,Out,Parted ways with club due to personal reasons,PAR|tj warren
@@ -91,13 +92,13 @@ PBB,Mario Nakic,Uncertain,DNP in Rounds 17-18 (coach's decision). Played in the 
 PBB,Luca Vildoza,Out,"Suffered a finger fracture in Round 15. Underwent surgery; out indefinitely, but will start light training on 12.24",PBB|luca vildoza
 RMB,Gabriel Deck,Out,"Underwent left shoulder surgery on October 14, expected to be out until mid-February/mid-March.",RMB|gabriel deck
 RMB,Usman Garuba,Out,Out indefinitely with a torn ACL,RMB|usman garuba
-RMB,Timothe Luwawu-Cabarrot,Uncertain,DNP in Round 18 (sprained right ankle). DNP in the domestic league (12.20),RMB|timothe luwawu cabarrot
-RMB,Olivier Sarr,Uncertain,DNP in Rounds 17-18 (foot). DNP in the domestic league (12.20),RMB|olivier sarr
+RMB,Timothe Luwawu-Cabarrot,Out,DNP in Round 18 (sprained right ankle). DNP in the domestic league (12.20),RMB|timothe luwawu cabarrot
+RMB,Olivier Sarr,Out,DNP in Rounds 17-18 (foot). DNP in the domestic league (12.20),RMB|olivier sarr
+RMB,Nick Smith Jr.,Ready,Travels with team for Round 19 after DNP in Round 18 (coach's decision),RMB|nick smith jr
 VBC,Mouhamadou Gueye,Uncertain,DNP in Rounds 16-18 (coach's decision). Played  in the domestic league (12.20),VBC|mouhamadou gueye
 VBC,Lucas Mari,Uncertain,DNP in Rounds 11-18 (coach's decision). DNP in the domestic league (12.20),VBC|lucas mari
 VBC,Nate Reuvers,Out,Set to miss several months after undergoing foot surgery (12.03),VBC|nate reuvers
-VBC,TJ Shorts II,Uncertain,Missed Sunday's ACB League game due to left ankle sprain,VBC|tj shorts ii
-VIR,Derrick Alston Jr.,Uncertain,Missed domestic game against Reggio Emilia with a significant right-hand contusion. Day-to-day,VIR|derrick alston jr
+VIR,Derrick Alston Jr.,Out,Missed domestic game against Reggio Emilia with a significant right-hand contusion. Day-to-day,VIR|derrick alston jr
 VIR,Matteo Baiocchi,Uncertain,DNP in Rounds 1-18 (coach's decision). DNP in the domestic league (12.20),VIR|matteo baiocchi
 VIR,Davide Casarin,Out,"Out for eight weeks and at least until Round 21 (bone bruise, 11.09)",VIR|davide casarin
 VIR,Francesco Ferrari,Uncertain,DNP in Rounds 13-18 (coach's decision). Played in the domestic league (12.20),VIR|francesco ferrari
